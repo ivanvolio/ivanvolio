@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Check out my projects in the [repositories](https://github.com/volioivan?tab=repositories)
+- 🔭 Check out my projects in the [repositories](https://github.com/ivanvolio?tab=repositories)
 - 📚 Focus: memory management, low-level programming, STM32
 - 🎯 Looking for my first job or internship as an Embedded C Developer
 - 📍 Ukraine
